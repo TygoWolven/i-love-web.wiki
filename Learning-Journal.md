@@ -1,0 +1,1 @@
+Welkom in de Learning Journal van Tygo Wolven.
